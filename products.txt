@@ -1,0 +1,3 @@
+Vitamin C Serum,Garnier,200,1000.0,France
+Skin Cleanser,Cetaphil,124,1000.0,Switzerland
+Sunscreen,Aqualogica,400,1400.0,India
